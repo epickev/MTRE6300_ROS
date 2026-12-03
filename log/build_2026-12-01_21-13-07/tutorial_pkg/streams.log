@@ -1,0 +1,43 @@
+[0.069s] Invoking command in '/home/kev/rosbot_ws/build/tutorial_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/tutorial_pkg -- -j6 -l6
+[0.181s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.423s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.426s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.438s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.452s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.462s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.529s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[0.562s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.566s] -- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.685s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.732s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[0.741s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[0.747s] -- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.911s] -- Configuring done
+[0.994s] -- Generating done
+[1.010s] -- Build files have been written to: /home/kev/rosbot_ws/build/tutorial_pkg
+[1.059s] [35m[1mConsolidate compiler generated dependencies of target my_first_node[0m
+[1.078s] [35m[1mConsolidate compiler generated dependencies of target tf_broadcaster[0m
+[1.078s] [35m[1mConsolidate compiler generated dependencies of target tf_listener[0m
+[1.078s] [ 12%] [32mBuilding CXX object CMakeFiles/tracker.dir/src/tracker.cpp.o[0m
+[1.086s] [ 25%] [32mBuilding CXX object CMakeFiles/my_first_node.dir/src/my_first_node.cpp.o[0m
+[1.098s] [ 37%] [32mBuilding CXX object CMakeFiles/tf_listener.dir/src/tf_listener.cpp.o[0m
+[1.116s] [ 50%] [32mBuilding CXX object CMakeFiles/tf_broadcaster.dir/src/tf_broadcaster.cpp.o[0m
+[1.514s] [01m[K/home/kev/rosbot_ws/src/tutorial_pkg/src/tracker.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kcv_bridge/cv_bridge.hpp: No such file or directory
+[1.517s]     2 | #include [01;31m[K<cv_bridge/cv_bridge.hpp>[m[K
+[1.518s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.518s] compilation terminated.
+[1.518s] gmake[2]: *** [CMakeFiles/tracker.dir/build.make:76: CMakeFiles/tracker.dir/src/tracker.cpp.o] Error 1
+[1.518s] gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/tracker.dir/all] Error 2
+[1.518s] gmake[1]: *** Waiting for unfinished jobs....
+[5.975s] [01m[K/home/kev/rosbot_ws/src/tutorial_pkg/src/my_first_node.cpp:[m[K In member function ‘[01m[Kvoid MyNode::counter_callback(std_srvs::srv::Trigger_Request_<std::allocator<void> >::SharedPtr, std_srvs::srv::Trigger_Response_<std::allocator<void> >::SharedPtr)[m[K’:
+[5.975s] [01m[K/home/kev/rosbot_ws/src/tutorial_pkg/src/my_first_node.cpp:61:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.975s]    61 |     [01;35m[Kconst std_srvs::srv::Trigger::Request::SharedPtr req[m[K,
+[5.975s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[6.926s] [ 62%] [32m[1mLinking CXX executable tf_listener[0m
+[7.102s] [ 62%] Built target tf_listener
+[7.488s] [ 75%] [32m[1mLinking CXX executable tf_broadcaster[0m
+[7.629s] [ 75%] Built target tf_broadcaster
+[11.171s] [ 87%] [32m[1mLinking CXX executable my_first_node[0m
+[11.580s] [ 87%] Built target my_first_node
+[11.582s] gmake: *** [Makefile:146: all] Error 2
+[11.588s] Invoked command in '/home/kev/rosbot_ws/build/tutorial_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/tutorial_pkg -- -j6 -l6

@@ -1,0 +1,31 @@
+[0.040s] Invoking command in '/home/kev/rosbot_ws/build/slam_pract': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kev/rosbot_ws/install/rosbot_controller:/home/kev/rosbot_ws/install/rosbot_utils:/home/kev/rosbot_ws/install/rosbot_gazebo:/home/kev/rosbot_ws/install/rosbot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/slam_pract -- -j6 -l6
+[0.086s] Invoked command in '/home/kev/rosbot_ws/build/slam_pract' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kev/rosbot_ws/install/rosbot_controller:/home/kev/rosbot_ws/install/rosbot_utils:/home/kev/rosbot_ws/install/rosbot_gazebo:/home/kev/rosbot_ws/install/rosbot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/slam_pract -- -j6 -l6
+[0.087s] Invoking command in '/home/kev/rosbot_ws/build/slam_pract': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kev/rosbot_ws/install/rosbot_controller:/home/kev/rosbot_ws/install/rosbot_utils:/home/kev/rosbot_ws/install/rosbot_gazebo:/home/kev/rosbot_ws/install/rosbot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/slam_pract
+[0.109s] -- Install configuration: ""
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/config
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/config/slam.yaml
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/launch
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/launch/rviz.launch.py
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/launch/slam.launch.py
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/rviz
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/rviz/slam.rviz
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/rviz/practice_slam.rviz
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/map
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/map/map.pgm
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/map/map.yaml
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/ament_index/resource_index/package_run_dependencies/slam_pract
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/ament_index/resource_index/parent_prefix_path/slam_pract
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/environment/ament_prefix_path.sh
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/environment/ament_prefix_path.dsv
+[0.109s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/environment/path.sh
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/environment/path.dsv
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/local_setup.bash
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/local_setup.sh
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/local_setup.zsh
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/local_setup.dsv
+[0.110s] -- Installing: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.dsv
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/ament_index/resource_index/packages/slam_pract
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/cmake/slam_practConfig.cmake
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/cmake/slam_practConfig-version.cmake
+[0.110s] -- Up-to-date: /home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.xml
+[0.111s] Invoked command in '/home/kev/rosbot_ws/build/slam_pract' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kev/rosbot_ws/install/rosbot_controller:/home/kev/rosbot_ws/install/rosbot_utils:/home/kev/rosbot_ws/install/rosbot_gazebo:/home/kev/rosbot_ws/install/rosbot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/slam_pract

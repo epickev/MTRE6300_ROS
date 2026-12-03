@@ -1,0 +1,1 @@
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/ament_cmake_environment_hooks/local_setup.sh

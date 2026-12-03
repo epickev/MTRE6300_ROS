@@ -1,0 +1,23 @@
+[0.038s] Invoking command in '/home/kev/rosbot_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_joy -- -j6 -l6
+[0.237s] Invoked command in '/home/kev/rosbot_ws/build/rosbot_joy' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_joy -- -j6 -l6
+[0.248s] Invoking command in '/home/kev/rosbot_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_joy
+[0.271s] -- Install configuration: "Release"
+[0.271s] -- Execute custom install script
+[0.278s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/config/joy.yaml
+[0.278s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/launch/joy.launch.py
+[0.278s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/ament_index/resource_index/package_run_dependencies/rosbot_joy
+[0.293s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/ament_index/resource_index/parent_prefix_path/rosbot_joy
+[0.293s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/environment/ament_prefix_path.sh
+[0.294s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/environment/ament_prefix_path.dsv
+[0.309s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/environment/path.sh
+[0.309s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/environment/path.dsv
+[0.309s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/local_setup.bash
+[0.310s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/local_setup.sh
+[0.310s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/local_setup.zsh
+[0.310s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/local_setup.dsv
+[0.310s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.dsv
+[0.334s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/ament_index/resource_index/packages/rosbot_joy
+[0.334s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/cmake/rosbot_joyConfig.cmake
+[0.334s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/cmake/rosbot_joyConfig-version.cmake
+[0.334s] -- Up-to-date symlink: /home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.xml
+[0.408s] Invoked command in '/home/kev/rosbot_ws/build/rosbot_joy' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_joy

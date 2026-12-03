@@ -1,0 +1,4 @@
+Invoking command in '/home/kev/rosbot_ws/build/slam_pract': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/slam_pract -- -j6 -l6
+Invoked command in '/home/kev/rosbot_ws/build/slam_pract' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/slam_pract -- -j6 -l6
+Invoking command in '/home/kev/rosbot_ws/build/slam_pract': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/slam_pract
+Invoked command in '/home/kev/rosbot_ws/build/slam_pract' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/slam_pract

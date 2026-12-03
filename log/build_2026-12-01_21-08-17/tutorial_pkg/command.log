@@ -1,0 +1,4 @@
+Invoking command in '/home/kev/rosbot_ws/build/tutorial_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/kev/rosbot_ws/src/tutorial_pkg -DCMAKE_INSTALL_PREFIX=/home/kev/rosbot_ws/install/tutorial_pkg
+Invoked command in '/home/kev/rosbot_ws/build/tutorial_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/kev/rosbot_ws/src/tutorial_pkg -DCMAKE_INSTALL_PREFIX=/home/kev/rosbot_ws/install/tutorial_pkg
+Invoking command in '/home/kev/rosbot_ws/build/tutorial_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/tutorial_pkg -- -j6 -l6
+Invoked command in '/home/kev/rosbot_ws/build/tutorial_pkg' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/tutorial_pkg -- -j6 -l6

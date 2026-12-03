@@ -1,0 +1,1176 @@
+[0.136s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.136s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x738371616680>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x738371773940>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x738371773940>>, mixin_verb=('build',))
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.301s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.301s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kev/rosbot_ws'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.302s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extension 'ignore'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extension 'ignore_ament_install'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extensions ['colcon_pkg']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extension 'colcon_pkg'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extensions ['colcon_meta']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extension 'colcon_meta'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extensions ['ros']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/dynamixel_hardware_interface) by extension 'ros'
+[0.321s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dynamixel_hardware_interface' with type 'ros.ament_cmake' and name 'dynamixel_hardware_interface'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extensions ['ignore', 'ignore_ament_install']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extension 'ignore'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extension 'ignore_ament_install'
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extensions ['colcon_pkg']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extension 'colcon_pkg'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extensions ['colcon_meta']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extension 'colcon_meta'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extensions ['ros']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_components_description) by extension 'ros'
+[0.353s] DEBUG:colcon.colcon_core.package_identification:Package 'src/husarion_components_description' with type 'ros.ament_cmake' and name 'husarion_components_description'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'ignore'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'ignore_ament_install'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extensions ['colcon_pkg']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'colcon_pkg'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extensions ['colcon_meta']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'colcon_meta'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extensions ['ros']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'ros'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extensions ['cmake', 'python']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'cmake'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'python'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extensions ['python_setup_py']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers) by extension 'python_setup_py'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extension 'ignore'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extension 'ignore_ament_install'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extensions ['colcon_pkg']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extension 'colcon_pkg'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extensions ['colcon_meta']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extension 'colcon_meta'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extensions ['ros']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_controllers/mecanum_drive_controller) by extension 'ros'
+[0.355s] DEBUG:colcon.colcon_core.package_identification:Package 'src/husarion_controllers/mecanum_drive_controller' with type 'ros.ament_cmake' and name 'mecanum_drive_controller'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extensions ['ignore', 'ignore_ament_install']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extension 'ignore'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extension 'ignore_ament_install'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extensions ['colcon_pkg']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extension 'colcon_pkg'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extensions ['colcon_meta']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extension 'colcon_meta'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extensions ['ros']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/husarion_gz_worlds) by extension 'ros'
+[0.356s] DEBUG:colcon.colcon_core.package_identification:Package 'src/husarion_gz_worlds' with type 'ros.ament_cmake' and name 'husarion_gz_worlds'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extensions ['ignore', 'ignore_ament_install']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'ignore'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'ignore_ament_install'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extensions ['colcon_pkg']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'colcon_pkg'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extensions ['colcon_meta']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'colcon_meta'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extensions ['ros']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'ros'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extensions ['cmake', 'python']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'cmake'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'python'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extensions ['python_setup_py']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x) by extension 'python_setup_py'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extensions ['ignore', 'ignore_ament_install']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extension 'ignore'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extension 'ignore_ament_install'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extensions ['colcon_pkg']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extension 'colcon_pkg'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extensions ['colcon_meta']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extension 'colcon_meta'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extensions ['ros']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_description) by extension 'ros'
+[0.357s] DEBUG:colcon.colcon_core.package_identification:Package 'src/open_manipulator_x/open_manipulator_x_description' with type 'ros.ament_cmake' and name 'open_manipulator_x_description'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extensions ['ignore', 'ignore_ament_install']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extension 'ignore'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extension 'ignore_ament_install'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extensions ['colcon_pkg']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extension 'colcon_pkg'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extensions ['colcon_meta']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extension 'colcon_meta'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extensions ['ros']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_joy) by extension 'ros'
+[0.358s] DEBUG:colcon.colcon_core.package_identification:Package 'src/open_manipulator_x/open_manipulator_x_joy' with type 'ros.ament_cmake' and name 'open_manipulator_x_joy'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extension 'ignore'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extension 'ignore_ament_install'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extensions ['colcon_pkg']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extension 'colcon_pkg'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extensions ['colcon_meta']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extension 'colcon_meta'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extensions ['ros']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/open_manipulator_x/open_manipulator_x_moveit) by extension 'ros'
+[0.359s] DEBUG:colcon.colcon_core.package_identification:Package 'src/open_manipulator_x/open_manipulator_x_moveit' with type 'ros.ament_cmake' and name 'open_manipulator_x_moveit'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'ignore'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'ignore_ament_install'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extensions ['colcon_pkg']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'colcon_pkg'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extensions ['colcon_meta']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'colcon_meta'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extensions ['ros']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'ros'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extensions ['cmake', 'python']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'cmake'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'python'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extensions ['python_setup_py']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros) by extension 'python_setup_py'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extensions ['ignore', 'ignore_ament_install']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'ignore'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'ignore_ament_install'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extensions ['colcon_pkg']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'colcon_pkg'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extensions ['colcon_meta']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'colcon_meta'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extensions ['ros']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'ros'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extensions ['cmake', 'python']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'cmake'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'python'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extensions ['python_setup_py']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/docker) by extension 'python_setup_py'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extensions ['ignore', 'ignore_ament_install']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extension 'ignore'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extension 'ignore_ament_install'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extensions ['colcon_pkg']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extension 'colcon_pkg'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extensions ['colcon_meta']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extension 'colcon_meta'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extensions ['ros']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot) by extension 'ros'
+[0.362s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot' with type 'ros.ament_cmake' and name 'rosbot'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extension 'ignore'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extension 'ignore_ament_install'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extensions ['colcon_pkg']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extension 'colcon_pkg'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extensions ['colcon_meta']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extension 'colcon_meta'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extensions ['ros']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_bringup) by extension 'ros'
+[0.365s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_bringup' with type 'ros.ament_python' and name 'rosbot_bringup'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extension 'ignore_ament_install'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extensions ['colcon_pkg']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extension 'colcon_pkg'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extensions ['colcon_meta']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extension 'colcon_meta'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extensions ['ros']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_controller) by extension 'ros'
+[0.366s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_controller' with type 'ros.ament_python' and name 'rosbot_controller'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extension 'ignore'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extension 'ignore_ament_install'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extensions ['colcon_pkg']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extension 'colcon_pkg'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extensions ['colcon_meta']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extension 'colcon_meta'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extensions ['ros']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_description) by extension 'ros'
+[0.367s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_description' with type 'ros.ament_cmake' and name 'rosbot_description'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extension 'ignore'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extension 'ignore_ament_install'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extensions ['colcon_pkg']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extension 'colcon_pkg'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extensions ['colcon_meta']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extension 'colcon_meta'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extensions ['ros']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_gazebo) by extension 'ros'
+[0.371s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_gazebo' with type 'ros.ament_python' and name 'rosbot_gazebo'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extension 'ignore'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extension 'ignore_ament_install'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extensions ['colcon_pkg']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extension 'colcon_pkg'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extensions ['colcon_meta']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extension 'colcon_meta'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extensions ['ros']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_hardware_interfaces) by extension 'ros'
+[0.373s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_hardware_interfaces' with type 'ros.ament_cmake' and name 'rosbot_hardware_interfaces'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extensions ['ignore', 'ignore_ament_install']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extension 'ignore'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extension 'ignore_ament_install'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extensions ['colcon_pkg']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extension 'colcon_pkg'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extensions ['colcon_meta']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extension 'colcon_meta'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extensions ['ros']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_joy) by extension 'ros'
+[0.373s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_joy' with type 'ros.ament_cmake' and name 'rosbot_joy'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extensions ['ignore', 'ignore_ament_install']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extension 'ignore'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extension 'ignore_ament_install'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extensions ['colcon_pkg']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extension 'colcon_pkg'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extensions ['colcon_meta']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extension 'colcon_meta'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extensions ['ros']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_localization) by extension 'ros'
+[0.375s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_localization' with type 'ros.ament_cmake' and name 'rosbot_localization'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extension 'ignore'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extension 'ignore_ament_install'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extensions ['colcon_pkg']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extension 'colcon_pkg'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extensions ['colcon_meta']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extension 'colcon_meta'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extensions ['ros']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosbot_ros/rosbot_utils) by extension 'ros'
+[0.376s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosbot_ros/rosbot_utils' with type 'ros.ament_python' and name 'rosbot_utils'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extensions ['ignore', 'ignore_ament_install']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extension 'ignore'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extension 'ignore_ament_install'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extensions ['colcon_pkg']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extension 'colcon_pkg'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extensions ['colcon_meta']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extension 'colcon_meta'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extensions ['ros']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam_pract) by extension 'ros'
+[0.376s] DEBUG:colcon.colcon_core.package_identification:Package 'src/slam_pract' with type 'ros.ament_cmake' and name 'slam_pract'
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.406s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.407s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.409s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 409 installed packages in /opt/ros/humble
+[0.411s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'cmake_args' from command line to 'None'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'cmake_target' from command line to 'None'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.458s] Level 5:colcon.colcon_core.verb:set package 'dynamixel_hardware_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.458s] DEBUG:colcon.colcon_core.verb:Building package 'dynamixel_hardware_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/dynamixel_hardware_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/dynamixel_hardware_interface', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/dynamixel_hardware_interface', 'symlink_install': False, 'test_result_base': None}
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'cmake_target' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_components_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.459s] DEBUG:colcon.colcon_core.verb:Building package 'husarion_components_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/husarion_components_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/husarion_components_description', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/husarion_components_description', 'symlink_install': False, 'test_result_base': None}
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'cmake_target' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'cmake_clean_cache' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'cmake_clean_first' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'cmake_force_configure' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'ament_cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'catkin_cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'husarion_gz_worlds' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.459s] DEBUG:colcon.colcon_core.verb:Building package 'husarion_gz_worlds' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/husarion_gz_worlds', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/husarion_gz_worlds', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/husarion_gz_worlds', 'symlink_install': False, 'test_result_base': None}
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'cmake_target' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.459s] Level 5:colcon.colcon_core.verb:set package 'mecanum_drive_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.459s] DEBUG:colcon.colcon_core.verb:Building package 'mecanum_drive_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/mecanum_drive_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/mecanum_drive_controller', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/husarion_controllers/mecanum_drive_controller', 'symlink_install': False, 'test_result_base': None}
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'cmake_target' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'cmake_clean_first' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'cmake_force_configure' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'ament_cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_joy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.460s] DEBUG:colcon.colcon_core.verb:Building package 'open_manipulator_x_joy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/open_manipulator_x_joy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/open_manipulator_x_joy', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_joy', 'symlink_install': False, 'test_result_base': None}
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'cmake_target' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'cmake_clean_first' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'cmake_force_configure' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'ament_cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.460s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot', 'symlink_install': False, 'test_result_base': None}
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.460s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_bringup', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.460s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.461s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_gazebo', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_hardware_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.461s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_hardware_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_hardware_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_hardware_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'cmake_target' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'cmake_clean_first' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'cmake_force_configure' from command line to 'False'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'ament_cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'rosbot_joy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.461s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_joy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_joy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_joy', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_joy', 'symlink_install': False, 'test_result_base': None}
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'cmake_args' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'cmake_target' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'cmake_clean_cache' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'cmake_clean_first' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'cmake_force_configure' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'ament_cmake_args' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'catkin_cmake_args' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_localization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.462s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_localization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_localization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_localization', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_localization', 'symlink_install': False, 'test_result_base': None}
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'cmake_args' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'cmake_target' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'cmake_clean_cache' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'cmake_clean_first' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'cmake_force_configure' from command line to 'False'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'ament_cmake_args' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'catkin_cmake_args' from command line to 'None'
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'rosbot_utils' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.462s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_utils' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_utils', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_utils', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_utils', 'symlink_install': False, 'test_result_base': None}
+[0.462s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'cmake_target' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'cmake_clean_cache' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'cmake_clean_first' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'cmake_force_configure' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'ament_cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'catkin_cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'slam_pract' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.463s] DEBUG:colcon.colcon_core.verb:Building package 'slam_pract' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/slam_pract', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/slam_pract', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/slam_pract', 'symlink_install': False, 'test_result_base': None}
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_target' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.463s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.463s] DEBUG:colcon.colcon_core.verb:Building package 'open_manipulator_x_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/open_manipulator_x_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/open_manipulator_x_description', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_description', 'symlink_install': False, 'test_result_base': None}
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'cmake_target' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.464s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_description', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_description', 'symlink_install': False, 'test_result_base': None}
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'cmake_target' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'open_manipulator_x_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.464s] DEBUG:colcon.colcon_core.verb:Building package 'open_manipulator_x_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/open_manipulator_x_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/open_manipulator_x_moveit', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_moveit', 'symlink_install': False, 'test_result_base': None}
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'cmake_target' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.464s] Level 5:colcon.colcon_core.verb:set package 'rosbot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.465s] DEBUG:colcon.colcon_core.verb:Building package 'rosbot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kev/rosbot_ws/build/rosbot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kev/rosbot_ws/install/rosbot_controller', 'merge_install': False, 'path': '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_controller', 'symlink_install': False, 'test_result_base': None}
+[0.465s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.466s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.466s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/dynamixel_hardware_interface' with build type 'ament_cmake'
+[0.466s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/dynamixel_hardware_interface'
+[0.471s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.471s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.471s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.475s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/husarion_components_description' with build type 'ament_cmake'
+[0.475s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/husarion_components_description'
+[0.475s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.475s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.480s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_joy' with build type 'ament_cmake'
+[0.480s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_joy'
+[0.480s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.480s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.485s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/husarion_controllers/mecanum_drive_controller' with build type 'ament_cmake'
+[0.485s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/husarion_controllers/mecanum_drive_controller'
+[0.485s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.485s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.495s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_utils' with build type 'ament_python'
+[0.495s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_utils', 'ament_prefix_path')
+[0.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/hook/ament_prefix_path.ps1'
+[0.499s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/hook/ament_prefix_path.dsv'
+[0.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/hook/ament_prefix_path.sh'
+[0.501s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.501s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.504s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/husarion_gz_worlds' with build type 'ament_cmake'
+[0.504s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/husarion_gz_worlds'
+[0.504s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.504s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.524s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/dynamixel_hardware_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/dynamixel_hardware_interface -- -j6 -l6
+[0.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/husarion_components_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/husarion_components_description -- -j6 -l6
+[0.546s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/open_manipulator_x_joy': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/open_manipulator_x_joy -- -j6 -l6
+[0.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/mecanum_drive_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/mecanum_drive_controller -- -j6 -l6
+[0.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/husarion_gz_worlds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/husarion_gz_worlds -- -j6 -l6
+[0.992s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_utils'
+[0.993s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.993s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.005s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/husarion_components_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/husarion_components_description -- -j6 -l6
+[1.016s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/husarion_components_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/husarion_components_description
+[1.017s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/husarion_gz_worlds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/husarion_gz_worlds -- -j6 -l6
+[1.019s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/husarion_gz_worlds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/husarion_gz_worlds
+[1.029s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/dynamixel_hardware_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/dynamixel_hardware_interface -- -j6 -l6
+[1.030s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/dynamixel_hardware_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/dynamixel_hardware_interface
+[1.031s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/mecanum_drive_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/mecanum_drive_controller -- -j6 -l6
+[1.036s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/mecanum_drive_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/mecanum_drive_controller
+[1.040s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/open_manipulator_x_joy' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/open_manipulator_x_joy -- -j6 -l6
+[1.063s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/open_manipulator_x_joy': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/open_manipulator_x_joy
+[1.126s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(husarion_gz_worlds)
+[1.141s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds' for CMake module files
+[1.141s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds' for CMake config files
+[1.149s] Level 1:colcon.colcon_core.shell:create_environment_hook('husarion_gz_worlds', 'cmake_prefix_path')
+[1.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/hook/cmake_prefix_path.ps1'
+[1.150s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/hook/cmake_prefix_path.dsv'
+[1.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/hook/cmake_prefix_path.sh'
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/bin'
+[1.164s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/lib/pkgconfig/husarion_gz_worlds.pc'
+[1.165s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/lib/python3.10/site-packages'
+[1.165s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/bin'
+[1.165s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.ps1'
+[1.169s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.dsv'
+[1.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.sh'
+[1.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.bash'
+[1.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/husarion_gz_worlds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/husarion_gz_worlds
+[1.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.zsh'
+[1.188s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/husarion_gz_worlds/share/colcon-core/packages/husarion_gz_worlds)
+[1.189s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(husarion_gz_worlds)
+[1.189s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds' for CMake module files
+[1.190s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds' for CMake config files
+[1.190s] Level 1:colcon.colcon_core.shell:create_environment_hook('husarion_gz_worlds', 'cmake_prefix_path')
+[1.190s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/hook/cmake_prefix_path.ps1'
+[1.191s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/hook/cmake_prefix_path.dsv'
+[1.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/hook/cmake_prefix_path.sh'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/bin'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/lib/pkgconfig/husarion_gz_worlds.pc'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/lib/python3.10/site-packages'
+[1.192s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_gz_worlds/bin'
+[1.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.ps1'
+[1.193s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.dsv'
+[1.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.sh'
+[1.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.bash'
+[1.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.zsh'
+[1.201s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/husarion_gz_worlds/share/colcon-core/packages/husarion_gz_worlds)
+[1.203s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_joy)
+[1.203s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy' for CMake module files
+[1.204s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy' for CMake config files
+[1.204s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_joy', 'cmake_prefix_path')
+[1.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/hook/cmake_prefix_path.ps1'
+[1.205s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/hook/cmake_prefix_path.dsv'
+[1.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/hook/cmake_prefix_path.sh'
+[1.206s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/lib'
+[1.206s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/bin'
+[1.206s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/lib/pkgconfig/open_manipulator_x_joy.pc'
+[1.206s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/lib/python3.10/site-packages'
+[1.206s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/bin'
+[1.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.ps1'
+[1.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/open_manipulator_x_joy' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/open_manipulator_x_joy
+[1.215s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.dsv'
+[1.215s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.sh'
+[1.215s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.bash'
+[1.216s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.zsh'
+[1.218s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/colcon-core/packages/open_manipulator_x_joy)
+[1.219s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_joy)
+[1.219s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy' for CMake module files
+[1.219s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy' for CMake config files
+[1.219s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_joy', 'cmake_prefix_path')
+[1.220s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/hook/cmake_prefix_path.ps1'
+[1.220s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/hook/cmake_prefix_path.dsv'
+[1.221s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/hook/cmake_prefix_path.sh'
+[1.221s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/lib'
+[1.221s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/bin'
+[1.221s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/lib/pkgconfig/open_manipulator_x_joy.pc'
+[1.221s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/lib/python3.10/site-packages'
+[1.222s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_joy/bin'
+[1.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.ps1'
+[1.227s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.dsv'
+[1.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.sh'
+[1.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.bash'
+[1.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/open_manipulator_x_joy/package.zsh'
+[1.232s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/open_manipulator_x_joy/share/colcon-core/packages/open_manipulator_x_joy)
+[1.232s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot' with build type 'ament_cmake'
+[1.232s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot'
+[1.232s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.232s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.242s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_hardware_interface)
+[1.242s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface' for CMake module files
+[1.243s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface' for CMake config files
+[1.243s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware_interface', 'cmake_prefix_path')
+[1.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/cmake_prefix_path.ps1'
+[1.245s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/cmake_prefix_path.dsv'
+[1.252s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/cmake_prefix_path.sh'
+[1.258s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/dynamixel_hardware_interface' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/dynamixel_hardware_interface
+[1.259s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib'
+[1.259s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware_interface', 'ld_library_path_lib')
+[1.259s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/ld_library_path_lib.ps1'
+[1.260s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/ld_library_path_lib.dsv'
+[1.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/ld_library_path_lib.sh'
+[1.261s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/bin'
+[1.261s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib/pkgconfig/dynamixel_hardware_interface.pc'
+[1.261s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib/python3.10/site-packages'
+[1.261s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/bin'
+[1.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.ps1'
+[1.262s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.dsv'
+[1.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.sh'
+[1.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.bash'
+[1.264s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.zsh'
+[1.264s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/colcon-core/packages/dynamixel_hardware_interface)
+[1.266s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dynamixel_hardware_interface)
+[1.266s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface' for CMake module files
+[1.267s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface' for CMake config files
+[1.268s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware_interface', 'cmake_prefix_path')
+[1.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/cmake_prefix_path.ps1'
+[1.269s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/cmake_prefix_path.dsv'
+[1.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/cmake_prefix_path.sh'
+[1.277s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib'
+[1.277s] Level 1:colcon.colcon_core.shell:create_environment_hook('dynamixel_hardware_interface', 'ld_library_path_lib')
+[1.277s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/ld_library_path_lib.ps1'
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/ld_library_path_lib.dsv'
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/hook/ld_library_path_lib.sh'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/bin'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib/pkgconfig/dynamixel_hardware_interface.pc'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib/python3.10/site-packages'
+[1.281s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/bin'
+[1.281s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.ps1'
+[1.286s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.dsv'
+[1.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.sh'
+[1.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.bash'
+[1.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/dynamixel_hardware_interface/package.zsh'
+[1.289s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/dynamixel_hardware_interface/share/colcon-core/packages/dynamixel_hardware_interface)
+[1.289s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mecanum_drive_controller)
+[1.294s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller' for CMake module files
+[1.296s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/mecanum_drive_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/mecanum_drive_controller
+[1.298s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller' for CMake config files
+[1.298s] Level 1:colcon.colcon_core.shell:create_environment_hook('mecanum_drive_controller', 'cmake_prefix_path')
+[1.298s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/cmake_prefix_path.ps1'
+[1.299s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/cmake_prefix_path.dsv'
+[1.299s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/cmake_prefix_path.sh'
+[1.304s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/lib'
+[1.304s] Level 1:colcon.colcon_core.shell:create_environment_hook('mecanum_drive_controller', 'ld_library_path_lib')
+[1.304s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/ld_library_path_lib.ps1'
+[1.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/ld_library_path_lib.dsv'
+[1.305s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/ld_library_path_lib.sh'
+[1.306s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/bin'
+[1.306s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/lib/pkgconfig/mecanum_drive_controller.pc'
+[1.306s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/lib/python3.10/site-packages'
+[1.307s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/bin'
+[1.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.ps1'
+[1.344s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.dsv'
+[1.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.sh'
+[1.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.bash'
+[1.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.zsh'
+[1.351s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/mecanum_drive_controller/share/colcon-core/packages/mecanum_drive_controller)
+[1.354s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mecanum_drive_controller)
+[1.358s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller' for CMake module files
+[1.359s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller' for CMake config files
+[1.359s] Level 1:colcon.colcon_core.shell:create_environment_hook('mecanum_drive_controller', 'cmake_prefix_path')
+[1.359s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/cmake_prefix_path.ps1'
+[1.366s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/cmake_prefix_path.dsv'
+[1.367s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/cmake_prefix_path.sh'
+[1.369s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/lib'
+[1.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('mecanum_drive_controller', 'ld_library_path_lib')
+[1.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/ld_library_path_lib.ps1'
+[1.371s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/ld_library_path_lib.dsv'
+[1.371s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/hook/ld_library_path_lib.sh'
+[1.373s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/bin'
+[1.373s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/lib/pkgconfig/mecanum_drive_controller.pc'
+[1.373s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/lib/python3.10/site-packages'
+[1.373s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/mecanum_drive_controller/bin'
+[1.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.ps1'
+[1.374s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.dsv'
+[1.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.sh'
+[1.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.bash'
+[1.376s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/package.zsh'
+[1.376s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/mecanum_drive_controller/share/colcon-core/packages/mecanum_drive_controller)
+[1.377s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(husarion_components_description)
+[1.377s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description' for CMake module files
+[1.383s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/husarion_components_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/husarion_components_description
+[1.384s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description' for CMake config files
+[1.385s] Level 1:colcon.colcon_core.shell:create_environment_hook('husarion_components_description', 'cmake_prefix_path')
+[1.385s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/hook/cmake_prefix_path.ps1'
+[1.389s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/hook/cmake_prefix_path.dsv'
+[1.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/hook/cmake_prefix_path.sh'
+[1.391s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/bin'
+[1.391s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/lib/pkgconfig/husarion_components_description.pc'
+[1.391s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/lib/python3.10/site-packages'
+[1.391s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/bin'
+[1.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.ps1'
+[1.392s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.dsv'
+[1.393s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.sh'
+[1.394s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.bash'
+[1.394s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.zsh'
+[1.395s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/husarion_components_description/share/colcon-core/packages/husarion_components_description)
+[1.396s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(husarion_components_description)
+[1.397s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description' for CMake module files
+[1.397s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description' for CMake config files
+[1.397s] Level 1:colcon.colcon_core.shell:create_environment_hook('husarion_components_description', 'cmake_prefix_path')
+[1.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/hook/cmake_prefix_path.ps1'
+[1.398s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/hook/cmake_prefix_path.dsv'
+[1.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/hook/cmake_prefix_path.sh'
+[1.399s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/bin'
+[1.399s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/lib/pkgconfig/husarion_components_description.pc'
+[1.400s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/lib/python3.10/site-packages'
+[1.400s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/husarion_components_description/bin'
+[1.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.ps1'
+[1.401s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.dsv'
+[1.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.sh'
+[1.404s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.bash'
+[1.404s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.zsh'
+[1.405s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/husarion_components_description/share/colcon-core/packages/husarion_components_description)
+[1.406s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_description' with build type 'ament_cmake'
+[1.406s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_description'
+[1.406s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.406s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.416s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_bringup' with build type 'ament_python'
+[1.416s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_bringup', 'ament_prefix_path')
+[1.417s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/hook/ament_prefix_path.ps1'
+[1.418s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/hook/ament_prefix_path.dsv'
+[1.419s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/hook/ament_prefix_path.sh'
+[1.420s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.421s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.428s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_gazebo' with build type 'ament_python'
+[1.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_gazebo', 'ament_prefix_path')
+[1.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/hook/ament_prefix_path.ps1'
+[1.430s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/hook/ament_prefix_path.dsv'
+[1.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/hook/ament_prefix_path.sh'
+[1.432s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.432s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.440s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_hardware_interfaces' with build type 'ament_cmake'
+[1.440s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_hardware_interfaces'
+[1.441s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.441s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.456s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot -- -j6 -l6
+[1.469s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/open_manipulator_x_description': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kev/rosbot_ws/build/open_manipulator_x_description -- -j6 -l6
+[1.816s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_bringup'
+[1.816s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.816s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.049s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_gazebo'
+[2.049s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.049s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.075s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: dist_info, build_scripts, install_data, setopt, bdist_rpm, extract_messages, build, register, install_egg_info, clean, alias, init_catalog, install, bdist_wheel, bdist_egg, install_headers, install_scripts, bdist_dumb, upload, update_catalog, sdist, compile_catalog, install_lib, saveopts, symlink_data, egg_info, build_ext, easy_install, upload_docs, build_py, develop, rotate, check, test, build_clib, bdist
+[2.080s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_hardware_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_hardware_interfaces -- -j6 -l6
+[2.083s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_utils': PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_utils build --build-base /home/kev/rosbot_ws/build/rosbot_utils/build install --record /home/kev/rosbot_ws/build/rosbot_utils/install.log --install-scripts $base/lib/rosbot_utils --single-version-externally-managed install_data
+[2.096s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot -- -j6 -l6
+[2.096s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot
+[2.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/open_manipulator_x_description' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kev/rosbot_ws/build/open_manipulator_x_description -- -j6 -l6
+[2.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/open_manipulator_x_description': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kev/rosbot_ws/build/open_manipulator_x_description
+[2.158s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot)
+[2.159s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot' for CMake module files
+[2.159s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot
+[2.166s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot' for CMake config files
+[2.167s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot', 'cmake_prefix_path')
+[2.167s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot/share/rosbot/hook/cmake_prefix_path.ps1'
+[2.168s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot/share/rosbot/hook/cmake_prefix_path.dsv'
+[2.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot/share/rosbot/hook/cmake_prefix_path.sh'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/bin'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/lib/pkgconfig/rosbot.pc'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/lib/python3.10/site-packages'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/bin'
+[2.171s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.ps1'
+[2.176s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.dsv'
+[2.177s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.sh'
+[2.177s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.bash'
+[2.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.zsh'
+[2.178s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot/share/colcon-core/packages/rosbot)
+[2.179s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot)
+[2.179s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot' for CMake module files
+[2.179s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot' for CMake config files
+[2.179s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot', 'cmake_prefix_path')
+[2.179s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot/share/rosbot/hook/cmake_prefix_path.ps1'
+[2.184s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot/share/rosbot/hook/cmake_prefix_path.dsv'
+[2.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot/share/rosbot/hook/cmake_prefix_path.sh'
+[2.186s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/bin'
+[2.186s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/lib/pkgconfig/rosbot.pc'
+[2.187s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/lib/python3.10/site-packages'
+[2.187s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot/bin'
+[2.187s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.ps1'
+[2.188s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.dsv'
+[2.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.sh'
+[2.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.bash'
+[2.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot/share/rosbot/package.zsh'
+[2.190s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot/share/colcon-core/packages/rosbot)
+[2.194s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_joy' with build type 'ament_cmake'
+[2.196s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_joy'
+[2.197s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.240s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_joy -- -j6 -l6
+[2.241s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_description)
+[2.241s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description' for CMake module files
+[2.244s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/open_manipulator_x_description' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kev/rosbot_ws/build/open_manipulator_x_description
+[2.256s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description' for CMake config files
+[2.260s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_description', 'cmake_prefix_path')
+[2.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.ps1'
+[2.261s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.dsv'
+[2.263s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.sh'
+[2.272s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/bin'
+[2.272s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/lib/pkgconfig/open_manipulator_x_description.pc'
+[2.272s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/lib/python3.10/site-packages'
+[2.273s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/bin'
+[2.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.ps1'
+[2.280s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.dsv'
+[2.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.sh'
+[2.281s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.bash'
+[2.282s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.zsh'
+[2.286s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/open_manipulator_x_description/share/colcon-core/packages/open_manipulator_x_description)
+[2.287s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_description)
+[2.287s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description' for CMake module files
+[2.287s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description' for CMake config files
+[2.288s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_description', 'cmake_prefix_path')
+[2.288s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.ps1'
+[2.289s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.dsv'
+[2.348s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/hook/cmake_prefix_path.sh'
+[2.350s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/bin'
+[2.350s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/lib/pkgconfig/open_manipulator_x_description.pc'
+[2.350s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/lib/python3.10/site-packages'
+[2.350s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_description/bin'
+[2.350s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.ps1'
+[2.351s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.dsv'
+[2.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.sh'
+[2.354s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.bash'
+[2.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/package.zsh'
+[2.355s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/open_manipulator_x_description/share/colcon-core/packages/open_manipulator_x_description)
+[2.356s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_description' with build type 'ament_cmake'
+[2.356s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_description'
+[2.356s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.356s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.432s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_description': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_description -- -j6 -l6
+[2.440s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_joy' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_joy -- -j6 -l6
+[2.451s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_joy': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_joy
+[2.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_hardware_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_hardware_interfaces -- -j6 -l6
+[2.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_hardware_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_hardware_interfaces
+[2.498s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_hardware_interfaces)
+[2.499s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces' for CMake module files
+[2.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_hardware_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_hardware_interfaces
+[2.513s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces' for CMake config files
+[2.513s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_hardware_interfaces', 'cmake_prefix_path')
+[2.514s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/cmake_prefix_path.ps1'
+[2.514s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/cmake_prefix_path.dsv'
+[2.514s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/cmake_prefix_path.sh'
+[2.515s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/lib'
+[2.515s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_hardware_interfaces', 'ld_library_path_lib')
+[2.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/ld_library_path_lib.ps1'
+[2.516s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/ld_library_path_lib.dsv'
+[2.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/ld_library_path_lib.sh'
+[2.517s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/bin'
+[2.517s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/lib/pkgconfig/rosbot_hardware_interfaces.pc'
+[2.517s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/lib/python3.10/site-packages'
+[2.524s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/bin'
+[2.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.ps1'
+[2.537s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.dsv'
+[2.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.sh'
+[2.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.bash'
+[2.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.zsh'
+[2.539s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/colcon-core/packages/rosbot_hardware_interfaces)
+[2.539s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_hardware_interfaces)
+[2.539s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces' for CMake module files
+[2.540s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces' for CMake config files
+[2.540s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_hardware_interfaces', 'cmake_prefix_path')
+[2.540s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/cmake_prefix_path.ps1'
+[2.540s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/cmake_prefix_path.dsv'
+[2.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/cmake_prefix_path.sh'
+[2.542s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/lib'
+[2.542s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_hardware_interfaces', 'ld_library_path_lib')
+[2.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/ld_library_path_lib.ps1'
+[2.542s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/ld_library_path_lib.dsv'
+[2.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/hook/ld_library_path_lib.sh'
+[2.543s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/bin'
+[2.543s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/lib/pkgconfig/rosbot_hardware_interfaces.pc'
+[2.543s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/lib/python3.10/site-packages'
+[2.543s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/bin'
+[2.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.ps1'
+[2.558s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.dsv'
+[2.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.sh'
+[2.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.bash'
+[2.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/rosbot_hardware_interfaces/package.zsh'
+[2.562s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_hardware_interfaces/share/colcon-core/packages/rosbot_hardware_interfaces)
+[2.562s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_localization' with build type 'ament_cmake'
+[2.562s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_localization'
+[2.562s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.562s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.608s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_joy)
+[2.609s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy' for CMake module files
+[2.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_localization -- -j6 -l6
+[2.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_joy' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_joy
+[2.613s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy' for CMake config files
+[2.614s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_joy', 'cmake_prefix_path')
+[2.619s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/hook/cmake_prefix_path.ps1'
+[2.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/hook/cmake_prefix_path.dsv'
+[2.621s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/hook/cmake_prefix_path.sh'
+[2.626s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/bin'
+[2.626s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/lib/pkgconfig/rosbot_joy.pc'
+[2.626s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/lib/python3.10/site-packages'
+[2.627s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/bin'
+[2.627s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.ps1'
+[2.631s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.dsv'
+[2.632s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.sh'
+[2.632s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.bash'
+[2.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.zsh'
+[2.633s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_joy/share/colcon-core/packages/rosbot_joy)
+[2.639s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_joy)
+[2.639s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy' for CMake module files
+[2.643s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy' for CMake config files
+[2.643s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_joy', 'cmake_prefix_path')
+[2.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/hook/cmake_prefix_path.ps1'
+[2.650s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/hook/cmake_prefix_path.dsv'
+[2.650s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/hook/cmake_prefix_path.sh'
+[2.652s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/bin'
+[2.656s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/lib/pkgconfig/rosbot_joy.pc'
+[2.656s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/lib/python3.10/site-packages'
+[2.658s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_joy/bin'
+[2.664s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.ps1'
+[2.666s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.dsv'
+[2.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.sh'
+[2.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.bash'
+[2.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_joy/share/rosbot_joy/package.zsh'
+[2.672s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_joy/share/colcon-core/packages/rosbot_joy)
+[2.682s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/slam_pract' with build type 'ament_cmake'
+[2.682s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/slam_pract'
+[2.692s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.692s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.692s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_description' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_description -- -j6 -l6
+[2.693s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_description': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_description
+[2.709s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils' for CMake module files
+[2.710s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils' for CMake config files
+[2.711s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_utils' returned '0': PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_utils build --build-base /home/kev/rosbot_ws/build/rosbot_utils/build install --record /home/kev/rosbot_ws/build/rosbot_utils/install.log --install-scripts $base/lib/rosbot_utils --single-version-externally-managed install_data
+[2.711s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils/lib'
+[2.711s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils/bin'
+[2.711s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils/lib/pkgconfig/rosbot_utils.pc'
+[2.712s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils/lib/python3.10/site-packages'
+[2.712s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_utils', 'pythonpath')
+[2.712s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/hook/pythonpath.ps1'
+[2.714s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/hook/pythonpath.dsv'
+[2.718s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/hook/pythonpath.sh'
+[2.727s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_utils/bin'
+[2.728s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_utils)
+[2.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/package.ps1'
+[2.737s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/package.dsv'
+[2.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/package.sh'
+[2.753s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/package.bash'
+[2.759s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_utils/share/rosbot_utils/package.zsh'
+[2.768s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_utils/share/colcon-core/packages/rosbot_utils)
+[2.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_localization -- -j6 -l6
+[2.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/rosbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_localization
+[2.815s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_description)
+[2.815s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description' for CMake module files
+[2.815s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description' for CMake config files
+[2.816s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_description', 'cmake_prefix_path')
+[2.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/hook/cmake_prefix_path.ps1'
+[2.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/hook/cmake_prefix_path.dsv'
+[2.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/hook/cmake_prefix_path.sh'
+[2.839s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/bin'
+[2.840s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/lib/pkgconfig/rosbot_description.pc'
+[2.844s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/lib/python3.10/site-packages'
+[2.844s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/bin'
+[2.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/slam_pract': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/slam_pract -- -j6 -l6
+[2.853s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_description' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_description
+[2.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.ps1'
+[2.865s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.dsv'
+[2.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.sh'
+[2.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.bash'
+[2.867s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.zsh'
+[2.867s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_description/share/colcon-core/packages/rosbot_description)
+[2.869s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_description)
+[2.870s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description' for CMake module files
+[2.870s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description' for CMake config files
+[2.870s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_description', 'cmake_prefix_path')
+[2.871s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/hook/cmake_prefix_path.ps1'
+[2.871s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/hook/cmake_prefix_path.dsv'
+[2.871s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/hook/cmake_prefix_path.sh'
+[2.872s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/bin'
+[2.872s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/lib/pkgconfig/rosbot_description.pc'
+[2.872s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/lib/python3.10/site-packages'
+[2.872s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_description/bin'
+[2.873s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.ps1'
+[2.880s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.dsv'
+[2.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.sh'
+[2.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.bash'
+[2.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_description/share/rosbot_description/package.zsh'
+[2.902s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_description/share/colcon-core/packages/rosbot_description)
+[2.904s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_moveit' with build type 'ament_cmake'
+[2.904s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_moveit'
+[2.904s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.904s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.923s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: dist_info, build_scripts, install_data, setopt, bdist_rpm, extract_messages, build, register, install_egg_info, clean, alias, init_catalog, install, bdist_wheel, bdist_egg, install_headers, install_scripts, bdist_dumb, upload, update_catalog, sdist, compile_catalog, install_lib, saveopts, symlink_data, egg_info, build_ext, easy_install, upload_docs, build_py, develop, rotate, check, test, build_clib, bdist
+[2.925s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_gazebo': PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_gazebo build --build-base /home/kev/rosbot_ws/build/rosbot_gazebo/build install --record /home/kev/rosbot_ws/build/rosbot_gazebo/install.log --install-scripts $base/lib/rosbot_gazebo --single-version-externally-managed install_data
+[2.926s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: dist_info, build_scripts, install_data, setopt, bdist_rpm, extract_messages, build, register, install_egg_info, clean, alias, init_catalog, install, bdist_wheel, bdist_egg, install_headers, install_scripts, bdist_dumb, upload, update_catalog, sdist, compile_catalog, install_lib, saveopts, symlink_data, egg_info, build_ext, easy_install, upload_docs, build_py, develop, rotate, check, test, build_clib, bdist
+[2.933s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_localization)
+[2.933s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization' for CMake module files
+[2.937s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization' for CMake config files
+[2.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_localization', 'cmake_prefix_path')
+[2.940s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/hook/cmake_prefix_path.ps1'
+[2.945s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/hook/cmake_prefix_path.dsv'
+[2.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/hook/cmake_prefix_path.sh'
+[2.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_bringup': PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_bringup build --build-base /home/kev/rosbot_ws/build/rosbot_bringup/build install --record /home/kev/rosbot_ws/build/rosbot_bringup/install.log --install-scripts $base/lib/rosbot_bringup --single-version-externally-managed install_data
+[2.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/rosbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_localization
+[2.955s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/bin'
+[2.955s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/lib/pkgconfig/rosbot_localization.pc'
+[2.955s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/lib/python3.10/site-packages'
+[2.955s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/bin'
+[2.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.ps1'
+[2.956s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.dsv'
+[2.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.sh'
+[2.962s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.bash'
+[2.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.zsh'
+[2.970s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_localization/share/colcon-core/packages/rosbot_localization)
+[2.972s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_localization)
+[2.973s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization' for CMake module files
+[2.974s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization' for CMake config files
+[2.974s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_localization', 'cmake_prefix_path')
+[2.976s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/hook/cmake_prefix_path.ps1'
+[2.978s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/hook/cmake_prefix_path.dsv'
+[2.981s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/hook/cmake_prefix_path.sh'
+[2.986s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/bin'
+[2.986s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/lib/pkgconfig/rosbot_localization.pc'
+[2.987s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/lib/python3.10/site-packages'
+[2.988s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_localization/bin'
+[2.992s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.ps1'
+[2.993s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.dsv'
+[2.993s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.sh'
+[2.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.bash'
+[2.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.zsh'
+[2.995s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_localization/share/colcon-core/packages/rosbot_localization)
+[3.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/open_manipulator_x_moveit': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kev/rosbot_ws/build/open_manipulator_x_moveit -- -j6 -l6
+[3.309s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/open_manipulator_x_moveit' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kev/rosbot_ws/build/open_manipulator_x_moveit -- -j6 -l6
+[3.309s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/open_manipulator_x_moveit': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kev/rosbot_ws/build/open_manipulator_x_moveit
+[3.380s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_moveit)
+[3.381s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit' for CMake module files
+[3.382s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit' for CMake config files
+[3.382s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_moveit', 'cmake_prefix_path')
+[3.382s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/hook/cmake_prefix_path.ps1'
+[3.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/open_manipulator_x_moveit' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:/opt/ros/humble GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kev/rosbot_ws/build/open_manipulator_x_moveit
+[3.389s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/hook/cmake_prefix_path.dsv'
+[3.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/hook/cmake_prefix_path.sh'
+[3.390s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/lib'
+[3.390s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/bin'
+[3.390s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/lib/pkgconfig/open_manipulator_x_moveit.pc'
+[3.390s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/lib/python3.10/site-packages'
+[3.390s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/bin'
+[3.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.ps1'
+[3.391s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.dsv'
+[3.392s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.sh'
+[3.392s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.bash'
+[3.392s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.zsh'
+[3.393s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/colcon-core/packages/open_manipulator_x_moveit)
+[3.394s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(open_manipulator_x_moveit)
+[3.394s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit' for CMake module files
+[3.394s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit' for CMake config files
+[3.394s] Level 1:colcon.colcon_core.shell:create_environment_hook('open_manipulator_x_moveit', 'cmake_prefix_path')
+[3.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/hook/cmake_prefix_path.ps1'
+[3.395s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/hook/cmake_prefix_path.dsv'
+[3.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/hook/cmake_prefix_path.sh'
+[3.396s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/lib'
+[3.396s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/bin'
+[3.396s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/lib/pkgconfig/open_manipulator_x_moveit.pc'
+[3.396s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/lib/python3.10/site-packages'
+[3.397s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/bin'
+[3.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.ps1'
+[3.398s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.dsv'
+[3.399s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.sh'
+[3.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.bash'
+[3.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/open_manipulator_x_moveit/package.zsh'
+[3.401s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/open_manipulator_x_moveit/share/colcon-core/packages/open_manipulator_x_moveit)
+[3.410s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_controller' with build type 'ament_python'
+[3.410s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_controller', 'ament_prefix_path')
+[3.410s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/hook/ament_prefix_path.ps1'
+[3.411s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/hook/ament_prefix_path.dsv'
+[3.411s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/hook/ament_prefix_path.sh'
+[3.412s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.412s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.789s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_controller'
+[3.790s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.790s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.810s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup' for CMake module files
+[3.811s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_bringup' returned '0': PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_bringup build --build-base /home/kev/rosbot_ws/build/rosbot_bringup/build install --record /home/kev/rosbot_ws/build/rosbot_bringup/install.log --install-scripts $base/lib/rosbot_bringup --single-version-externally-managed install_data
+[3.816s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup' for CMake config files
+[3.816s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup/lib'
+[3.816s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup/bin'
+[3.816s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup/lib/pkgconfig/rosbot_bringup.pc'
+[3.817s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup/lib/python3.10/site-packages'
+[3.817s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_bringup', 'pythonpath')
+[3.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/hook/pythonpath.ps1'
+[3.817s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/hook/pythonpath.dsv'
+[3.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/hook/pythonpath.sh'
+[3.822s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_bringup/bin'
+[3.822s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_bringup)
+[3.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/package.ps1'
+[3.824s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/package.dsv'
+[3.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/package.sh'
+[3.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/package.bash'
+[3.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_bringup/share/rosbot_bringup/package.zsh'
+[3.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_bringup/share/colcon-core/packages/rosbot_bringup)
+[3.844s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo' for CMake module files
+[3.845s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo' for CMake config files
+[3.846s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_gazebo' returned '0': PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_gazebo build --build-base /home/kev/rosbot_ws/build/rosbot_gazebo/build install --record /home/kev/rosbot_ws/build/rosbot_gazebo/install.log --install-scripts $base/lib/rosbot_gazebo --single-version-externally-managed install_data
+[3.846s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo/lib'
+[3.846s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo/bin'
+[3.846s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo/lib/pkgconfig/rosbot_gazebo.pc'
+[3.847s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo/lib/python3.10/site-packages'
+[3.847s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_gazebo', 'pythonpath')
+[3.847s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/hook/pythonpath.ps1'
+[3.848s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/hook/pythonpath.dsv'
+[3.848s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/hook/pythonpath.sh'
+[3.849s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_gazebo/bin'
+[3.849s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_gazebo)
+[3.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/package.ps1'
+[3.851s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/package.dsv'
+[3.852s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/package.sh'
+[3.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/package.bash'
+[3.859s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_gazebo/share/rosbot_gazebo/package.zsh'
+[3.866s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_gazebo/share/colcon-core/packages/rosbot_gazebo)
+[3.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/slam_pract' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/slam_pract -- -j6 -l6
+[3.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/build/slam_pract': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/slam_pract
+[3.898s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_pract)
+[3.898s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract' for CMake module files
+[3.899s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/build/slam_pract' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/slam_pract
+[3.902s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract' for CMake config files
+[3.902s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_pract', 'cmake_prefix_path')
+[3.903s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/hook/cmake_prefix_path.ps1'
+[3.903s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/hook/cmake_prefix_path.dsv'
+[3.904s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/hook/cmake_prefix_path.sh'
+[3.912s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/bin'
+[3.912s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/lib/pkgconfig/slam_pract.pc'
+[3.912s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/lib/python3.10/site-packages'
+[3.912s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/bin'
+[3.912s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.ps1'
+[3.914s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.dsv'
+[3.914s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.sh'
+[3.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.bash'
+[3.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.zsh'
+[3.916s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/slam_pract/share/colcon-core/packages/slam_pract)
+[3.916s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam_pract)
+[3.920s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract' for CMake module files
+[3.920s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract' for CMake config files
+[3.921s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam_pract', 'cmake_prefix_path')
+[3.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/hook/cmake_prefix_path.ps1'
+[3.922s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/hook/cmake_prefix_path.dsv'
+[3.922s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/hook/cmake_prefix_path.sh'
+[3.924s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/bin'
+[3.928s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/lib/pkgconfig/slam_pract.pc'
+[3.928s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/lib/python3.10/site-packages'
+[3.929s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/slam_pract/bin'
+[3.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.ps1'
+[3.930s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.dsv'
+[3.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.sh'
+[3.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.bash'
+[3.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/slam_pract/share/slam_pract/package.zsh'
+[3.939s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/slam_pract/share/colcon-core/packages/slam_pract)
+[4.263s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: dist_info, build_scripts, install_data, setopt, bdist_rpm, extract_messages, build, register, install_egg_info, clean, alias, init_catalog, install, bdist_wheel, bdist_egg, install_headers, install_scripts, bdist_dumb, upload, update_catalog, sdist, compile_catalog, install_lib, saveopts, symlink_data, egg_info, build_ext, easy_install, upload_docs, build_py, develop, rotate, check, test, build_clib, bdist
+[4.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_controller': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_moveit:/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/rosbot_utils:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/mecanum_drive_controller:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_moveit:/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/mecanum_drive_controller:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/mecanum_drive_controller/lib:/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_controller/lib/python3.10/site-packages:/home/kev/rosbot_ws/install/rosbot_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_controller build --build-base /home/kev/rosbot_ws/build/rosbot_controller/build install --record /home/kev/rosbot_ws/build/rosbot_controller/install.log --install-scripts $base/lib/rosbot_controller --single-version-externally-managed install_data
+[4.544s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller' for CMake module files
+[4.545s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kev/rosbot_ws/src/rosbot_ros/rosbot_controller' returned '0': AMENT_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_moveit:/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/rosbot_utils:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/mecanum_drive_controller:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kev/rosbot_ws/install/open_manipulator_x_moveit:/home/kev/rosbot_ws/install/rosbot_description:/home/kev/rosbot_ws/install/open_manipulator_x_description:/home/kev/rosbot_ws/install/open_manipulator_x_joy:/home/kev/rosbot_ws/install/mecanum_drive_controller:/home/kev/rosbot_ws/install/husarion_components_description:/home/kev/rosbot_ws/install/dynamixel_hardware_interface GAZEBO_MODEL_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${GAZEBO_MODEL_PATH} GZ_SIM_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/opt/ros/humble/share:/home/kev/rosbot_ws/install/husarion_components_description/share IGN_GAZEBO_RESOURCE_PATH=/home/kev/rosbot_ws/install/rosbot_description/share:/home/kev/rosbot_ws/install/open_manipulator_x_description/share:/home/kev/rosbot_ws/install/husarion_components_description/share:${IGN_GAZEBO_RESOURCE_PATH} LD_LIBRARY_PATH=/home/kev/rosbot_ws/install/mecanum_drive_controller/lib:/home/kev/rosbot_ws/install/dynamixel_hardware_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kev/rosbot_ws/build/rosbot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kev/rosbot_ws/install/rosbot_controller/lib/python3.10/site-packages:/home/kev/rosbot_ws/install/rosbot_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosbot_controller build --build-base /home/kev/rosbot_ws/build/rosbot_controller/build install --record /home/kev/rosbot_ws/build/rosbot_controller/install.log --install-scripts $base/lib/rosbot_controller --single-version-externally-managed install_data
+[4.545s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller' for CMake config files
+[4.546s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller/lib'
+[4.546s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller/bin'
+[4.546s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller/lib/pkgconfig/rosbot_controller.pc'
+[4.546s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller/lib/python3.10/site-packages'
+[4.547s] Level 1:colcon.colcon_core.shell:create_environment_hook('rosbot_controller', 'pythonpath')
+[4.547s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/hook/pythonpath.ps1'
+[4.548s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/hook/pythonpath.dsv'
+[4.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/hook/pythonpath.sh'
+[4.549s] Level 1:colcon.colcon_core.environment:checking '/home/kev/rosbot_ws/install/rosbot_controller/bin'
+[4.549s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rosbot_controller)
+[4.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/package.ps1'
+[4.550s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/package.dsv'
+[4.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/package.sh'
+[4.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/package.bash'
+[4.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/kev/rosbot_ws/install/rosbot_controller/share/rosbot_controller/package.zsh'
+[4.555s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kev/rosbot_ws/install/rosbot_controller/share/colcon-core/packages/rosbot_controller)
+[4.557s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.557s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.557s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.557s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.566s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.566s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.566s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.599s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.605s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kev/rosbot_ws/install/local_setup.ps1'
+[4.607s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kev/rosbot_ws/install/_local_setup_util_ps1.py'
+[4.611s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kev/rosbot_ws/install/setup.ps1'
+[4.612s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kev/rosbot_ws/install/local_setup.sh'
+[4.613s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kev/rosbot_ws/install/_local_setup_util_sh.py'
+[4.616s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kev/rosbot_ws/install/setup.sh'
+[4.619s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kev/rosbot_ws/install/local_setup.bash'
+[4.620s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kev/rosbot_ws/install/setup.bash'
+[4.622s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kev/rosbot_ws/install/local_setup.zsh'
+[4.623s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kev/rosbot_ws/install/setup.zsh'

@@ -1,0 +1,10 @@
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/uninstall.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/open_manipulator_x_joy_uninstall.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/joy_servo.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/test.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/edit_cache.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/rebuild_cache.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/list_install_components.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/install.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/install/local.dir
+/home/kev/rosbot_ws/build/open_manipulator_x_joy/CMakeFiles/install/strip.dir

@@ -1,0 +1,43 @@
+[0.014s] Invoking command in '/home/kev/rosbot_ws/build/rosbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/kev/rosbot_ws/src/rosbot_ros/rosbot_localization -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kev/rosbot_ws/install/rosbot_localization
+[0.087s] -- The C compiler identification is GNU 11.4.0
+[0.140s] -- The CXX compiler identification is GNU 11.4.0
+[0.150s] -- Detecting C compiler ABI info
+[0.302s] -- Detecting C compiler ABI info - done
+[0.302s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.302s] -- Detecting C compile features
+[0.302s] -- Detecting C compile features - done
+[0.302s] -- Detecting CXX compiler ABI info
+[0.418s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.427s] -- Detecting CXX compile features - done
+[0.434s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.566s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.607s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.670s] -- Configuring done
+[0.673s] -- Generating done
+[0.675s] -- Build files have been written to: /home/kev/rosbot_ws/build/rosbot_localization
+[0.680s] Invoked command in '/home/kev/rosbot_ws/build/rosbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/kev/rosbot_ws/src/rosbot_ros/rosbot_localization -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kev/rosbot_ws/install/rosbot_localization
+[0.681s] Invoking command in '/home/kev/rosbot_ws/build/rosbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_localization -- -j6 -l6
+[0.714s] Invoked command in '/home/kev/rosbot_ws/build/rosbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kev/rosbot_ws/build/rosbot_localization -- -j6 -l6
+[0.715s] Invoking command in '/home/kev/rosbot_ws/build/rosbot_localization': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_localization
+[0.720s] -- Install configuration: "Release"
+[0.721s] -- Execute custom install script
+[0.722s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/config/ekf.yaml
+[0.744s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/launch/ekf.launch.py
+[0.746s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/ament_index/resource_index/package_run_dependencies/rosbot_localization
+[0.757s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/ament_index/resource_index/parent_prefix_path/rosbot_localization
+[0.768s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/environment/ament_prefix_path.sh
+[0.780s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/environment/ament_prefix_path.dsv
+[0.846s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/environment/path.sh
+[0.846s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/environment/path.dsv
+[0.846s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/local_setup.bash
+[0.846s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/local_setup.sh
+[0.846s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/local_setup.zsh
+[0.846s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/local_setup.dsv
+[0.848s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.dsv
+[0.858s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/ament_index/resource_index/packages/rosbot_localization
+[0.867s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/cmake/rosbot_localizationConfig.cmake
+[0.881s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/cmake/rosbot_localizationConfig-version.cmake
+[0.887s] -- Symlinking: /home/kev/rosbot_ws/install/rosbot_localization/share/rosbot_localization/package.xml
+[0.916s] Invoked command in '/home/kev/rosbot_ws/build/rosbot_localization' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/kev/rosbot_ws/build/rosbot_localization

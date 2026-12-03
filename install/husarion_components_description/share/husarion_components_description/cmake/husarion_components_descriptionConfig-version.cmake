@@ -1,0 +1,1 @@
+/home/kev/rosbot_ws/build/husarion_components_description/ament_cmake_core/husarion_components_descriptionConfig-version.cmake
