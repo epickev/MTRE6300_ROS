@@ -1,1 +1,0 @@
-/home/kev/rosbot_ws/build/rosbot_description/ament_cmake_environment_hooks/setup_envs.sh

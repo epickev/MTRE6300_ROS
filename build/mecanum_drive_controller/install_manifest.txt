@@ -1,3 +1,0 @@
-/home/kev/rosbot_ws/install/mecanum_drive_controller/lib/libmecanum_drive_controller.so
-/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport.cmake
-/home/kev/rosbot_ws/install/mecanum_drive_controller/share/mecanum_drive_controller/cmake/export_mecanum_drive_controllerExport-release.cmake

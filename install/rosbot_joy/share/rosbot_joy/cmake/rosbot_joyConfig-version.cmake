@@ -1,1 +1,0 @@
-/home/kev/rosbot_ws/build/rosbot_joy/ament_cmake_core/rosbot_joyConfig-version.cmake

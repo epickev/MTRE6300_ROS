@@ -1,1 +1,0 @@
-/home/kev/rosbot_ws/src/husarion_components_description/launch/gz_kinova_6dof.launch.py

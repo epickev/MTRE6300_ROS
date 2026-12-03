@@ -1,1 +1,0 @@
-/home/kev/rosbot_ws/build/husarion_gz_worlds/ament_cmake_core/husarion_gz_worldsConfig-version.cmake

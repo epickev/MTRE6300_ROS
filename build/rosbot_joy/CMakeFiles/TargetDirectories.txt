@@ -1,9 +1,0 @@
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/uninstall.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/rosbot_joy_uninstall.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/test.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/edit_cache.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/rebuild_cache.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/list_install_components.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/install.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/install/local.dir
-/home/kev/rosbot_ws/build/rosbot_joy/CMakeFiles/install/strip.dir

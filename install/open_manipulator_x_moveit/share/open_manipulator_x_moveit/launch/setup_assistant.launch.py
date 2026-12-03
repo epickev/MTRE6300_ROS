@@ -1,1 +1,0 @@
-/home/kev/rosbot_ws/src/open_manipulator_x/open_manipulator_x_moveit/launch/setup_assistant.launch.py
